@@ -1,2 +1,4 @@
+solved_hailfinder.bif
+tests/sample.dat
 __pycache__/
 *.pyc

@@ -1,0 +1,20 @@
+network unknown {
+}
+variable A {
+  type discrete[2] { "true" "false" };
+}
+variable B {
+  type discrete[2] { "true" "false" };
+}
+variable C {
+  type discrete[2] { "true" "false" };
+}
+probability ( A ) {
+  table -1 -1 ;
+};
+probability ( B ) {
+  table -1 -1 ;
+};
+probability ( C | A B ) {
+  table -1 -1 -1 -1 -1 -1 -1 -1 ;
+};
